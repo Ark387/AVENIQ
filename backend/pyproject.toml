@@ -1,0 +1,10 @@
+[project]
+name = "aveniq-backend"
+version = "0.1.0"
+description = "AVENIQ - agentic AI retail operations copilot (backend)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning:app.*"]
